@@ -14,8 +14,6 @@ class LoginForm(FlaskForm):
     password = PasswordField('Password', validators=[DataRequired()])
     submit = SubmitField('Login')
 
-#for every form we use we have to make classes of these
-
 class ExpenseForm(FlaskForm):
     description = StringField('Description', validators=[
         DataRequired(),

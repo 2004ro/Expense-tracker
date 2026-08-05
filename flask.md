@@ -72,7 +72,14 @@ it is small data that stores the entire session.server sends the cookie to the b
 
 
 # For databsae:- We use SQLAlchemy:- we use flask with python class and then we interact with DB that is called ORM(Object-Relational Mapping )
-For this we want to install a library inside the virtual env.  if we want to add the new dependencies  in requirements.txt
+we need to run command:- pip install Flask-SQLAlchemy  
+For this we want to install a library inside the virtual env.  if we want to add the new dependencies  in requirements.txt pip install -r requirements.txt
+for email-vaildator:- pip install email-validator 
+for env file:-pip install python-dotenv
+for flask :-pip install flask 
+for virtual envir:-python -m venv  install flask-env 
+to activate the virtual env:-flask-env/Scripts/activate  
+to see all the dependencies or libraries required:-pip freeze  
 app.config['SQLALCHEMY_DATABASE_URI']="sqlite:///expense.db"
 here 3/// means to the root directory in the main folder
 

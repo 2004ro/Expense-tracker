@@ -1,5 +1,5 @@
-from app import db
-from datetime import datetime
+from app import app, db
 
-with db.app_context():
+# Creates the DB and creates the tables defined in models.py
+with app.app_context():
     db.create_all()
